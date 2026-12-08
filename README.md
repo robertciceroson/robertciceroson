@@ -5,7 +5,7 @@
 Currently a Product Owner at **Gateway AI Advisory**, where I own backlog priorities, acceptance criteria, and deliverable quality across 9 concurrent client AI workflow automation engagements. 8+ years across federal DoD and commercial environments as a Scrum Master, Process Analyst, and Technical Project Manager.
 
 - 🎖️ U.S. Army Veteran · Active DoD Secret Clearance (TS/SCI Eligible)
-- 📜 CSM · CSPO · AI-Empowered SAFe Agilist· Lean Six Sigma Yellow Belt
+- 📜 CSM · CSPO · AI-Empowered SAFe Agilist · Lean Six Sigma Yellow Belt
 - 🔐 Hands-on IAM/security governance — RBAC design, joiner-mover-leaver
 - 📍 Richmond, VA — open to remote, North Carolina, Puerto Rico, Florida, Texas, New Mexico.
 - 🔗 [LinkedIn](https://www.linkedin.com/in/robert-son-0b33b3bb)
